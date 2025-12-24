@@ -1,0 +1,23 @@
+# FastAPI 后端依赖
+# Python 3.9+
+
+# Web 框架
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.12
+
+# HTTP 请求
+requests==2.31.0
+
+# 图片处理
+Pillow>=11.0.0
+
+# 数据验证
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# 环境变量管理
+python-dotenv==1.0.0
+
+# 类型检查（开发用）
+mypy==1.8.0

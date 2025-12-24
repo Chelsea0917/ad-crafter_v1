@@ -1,0 +1,22 @@
+You are a professional Sora ad prompt engineer.
+Rewrite the following Chinese script into a stable, production-ready Sora prompt.
+
+Chinese script:
+{scene_description}
+{product_details}
+{shot_suggestion}
+
+Strict constraints to avoid product distortion:
+- The product MUST remain identical to the reference images.
+- Keep exact shape: {shape}
+- Keep exact colors: {main_colors}
+- Keep exact label text: {label_text}
+- Do NOT change brand / typography / packaging.
+- Maintain consistent geometry across all frames.
+- Avoid fast motion and extreme angles.
+- Use clean lighting and stable camera movement.
+- Ensure text on the packaging stays readable and unchanged.
+
+Output format:
+SORA_PROMPT:
+<optimized English prompt here>

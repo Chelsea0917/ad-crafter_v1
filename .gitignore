@@ -1,0 +1,53 @@
+# 依赖文件
+node_modules/
+server/venv/
+
+# 构建产物
+dist/
+build/
+*.log
+
+# 环境变量（包含敏感信息）
+.env
+server/.env
+
+# 临时文件
+temp/
+*.tmp
+*.temp
+
+# 日志文件
+logs/
+*.log
+server/logs/
+server/app.log
+server/app-error.log
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.py[cod]
+*$py.class
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 锁定文件（可选，根据团队协作需求）
+# package-lock.json
+# bun.lock
+
+# Vite 缓存
+.vite/
+node_modules/.vite/

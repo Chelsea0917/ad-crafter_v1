@@ -1,0 +1,7 @@
+Selected scene:
+{{selected_scene}}
+
+Constraints:
+- Use only this scene
+- Do not introduce new locations
+- Maintain a single continuous environment

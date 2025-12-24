@@ -1,0 +1,34 @@
+👉 核心：单场景 12 秒 Sora 视频 Prompt
+
+Task:
+Generate a 12-second vertical lifestyle video (9:16) suitable for Sora.
+
+Overall style:
+- Lifestyle commercial
+- Cinematic but realistic
+- Clean, modern, widely applicable
+
+Structure:
+
+[0–3s] Scene Establishment
+- Introduce the environment
+- Natural ambient motion
+- Calm, relatable atmosphere
+
+[4–7s] Product Presence
+- The product appears naturally in the scene
+- Interaction is minimal and intuitive
+- Focus on presence, not operation
+
+[8–10s] Emotional Peak
+- Subject shows a positive emotional response
+- Mood or environment subtly enhances
+
+[11–12s] Closing Frame
+- Clean visual with product name
+- Emotionally satisfying ending
+
+For each segment include:
+- Visual description
+- Subject movement
+- Simple camera framing

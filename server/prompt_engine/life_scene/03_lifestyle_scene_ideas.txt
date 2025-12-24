@@ -1,0 +1,27 @@
+👉 阶段 1：生成「单一生活场景主题（10 个）」
+
+Task:
+Generate 10 single-scene lifestyle video concepts that can fit ANY product.
+
+Rules:
+- Each concept uses only ONE environment
+- No comparisons, no before/after
+- Focus on daily life or common activities
+- Product appears naturally as part of the scene
+
+For each concept provide:
+1) Scene Title
+2) Environment description
+3) Emotional tone
+
+Do NOT mention specific product actions or forms.
+
+示例（抽象但可拍）
+
+1. Morning Reset
+Environment: Quiet home space with soft natural light
+Emotion: Calm, refreshed
+
+2. Outdoor Escape
+Environment: Open natural space with fresh air
+Emotion: Free, energized

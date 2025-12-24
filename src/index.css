@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 6%;
+    --foreground: 210 40% 98%;
+    
+    --card: 220 18% 10%;
+    --card-foreground: 210 40% 98%;
+    
+    --popover: 220 18% 10%;
+    --popover-foreground: 210 40% 98%;
+    
+    --primary: 190 100% 50%;
+    --primary-foreground: 220 20% 6%;
+    
+    --secondary: 220 15% 16%;
+    --secondary-foreground: 210 40% 98%;
+    
+    --muted: 220 15% 20%;
+    --muted-foreground: 215 20% 65%;
+    
+    --accent: 265 85% 60%;
+    --accent-foreground: 210 40% 98%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    
+    --border: 220 15% 20%;
+    --input: 220 15% 16%;
+    --ring: 190 100% 50%;
+    
+    --radius: 0.75rem;
+    
+    --sidebar-background: 220 18% 8%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 190 100% 50%;
+    --sidebar-primary-foreground: 220 20% 6%;
+    --sidebar-accent: 220 15% 16%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 220 15% 20%;
+    --sidebar-ring: 190 100% 50%;
+  }
+
+  .dark {
+    --background: 220 20% 6%;
+    --foreground: 210 40% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-xl border border-border/50 rounded-xl;
+    box-shadow: 0 4px 24px -4px hsl(0 0% 0% / 0.5);
+  }
+  
+  .glass-card-elevated {
+    @apply bg-card/90 backdrop-blur-xl border border-border/60 rounded-xl;
+    box-shadow: 0 8px 32px -8px hsl(0 0% 0% / 0.6);
+  }
+  
+  .gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(190 100% 50%), hsl(220 100% 60%));
+  }
+  
+  .gradient-text-accent {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(265 85% 60%), hsl(320 85% 55%));
+  }
+  
+  .glow-primary {
+    box-shadow: 0 0 40px hsl(190 100% 50% / 0.3);
+  }
+  
+  .glow-accent {
+    box-shadow: 0 0 40px hsl(265 85% 60% / 0.3);
+  }
+  
+  .step-indicator {
+    @apply w-10 h-10 rounded-full flex items-center justify-center text-sm font-semibold transition-all duration-300;
+  }
+  
+  .step-indicator-active {
+    @apply bg-primary text-primary-foreground;
+    box-shadow: 0 0 40px hsl(190 100% 50% / 0.3);
+  }
+  
+  .step-indicator-completed {
+    @apply bg-primary/20 text-primary border border-primary/50;
+  }
+  
+  .step-indicator-pending {
+    @apply bg-muted text-muted-foreground border border-border;
+  }
+  
+  .upload-zone {
+    @apply border-2 border-dashed border-border hover:border-primary/50 rounded-xl p-8 transition-all duration-300 cursor-pointer;
+    background: linear-gradient(180deg, hsl(220 18% 10% / 0.5), hsl(220 18% 8% / 0.5));
+  }
+  
+  .upload-zone:hover {
+    background: linear-gradient(180deg, hsl(220 18% 12% / 0.6), hsl(220 18% 10% / 0.6));
+    box-shadow: 0 0 40px hsl(190 100% 50% / 0.3);
+  }
+  
+  .image-thumbnail {
+    @apply relative rounded-lg overflow-hidden border border-border/50;
+    aspect-ratio: 1;
+  }
+  
+  .image-thumbnail img {
+    @apply w-full h-full object-cover transition-transform duration-300;
+  }
+  
+  .image-thumbnail:hover img {
+    @apply scale-105;
+  }
+  
+  .video-type-card {
+    @apply p-4 rounded-xl border border-border bg-secondary/30 cursor-pointer transition-all duration-300;
+  }
+  
+  .video-type-card:hover {
+    @apply border-primary/50 bg-secondary/50;
+  }
+  
+  .video-type-card.selected {
+    @apply border-primary bg-primary/10;
+    box-shadow: 0 0 40px hsl(190 100% 50% / 0.3);
+  }
+  
+  .prompt-editor {
+    @apply bg-secondary/50 border border-border rounded-xl p-4 font-mono text-sm leading-relaxed;
+  }
+  
+  .keyword-tag {
+    @apply px-3 py-1.5 rounded-full text-sm font-medium bg-primary/10 text-primary border border-primary/30;
+  }
+  
+  .struct-item {
+    @apply flex items-center gap-3 p-3 rounded-lg bg-secondary/30 border border-border/50;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out forwards;
+  }
+  
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out forwards;
+  }
+  
+  .animate-pulse-glow {
+    animation: pulseGlow 2s ease-in-out infinite;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { 
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to { 
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from { 
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to { 
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { 
+    box-shadow: 0 0 20px hsl(190 100% 50% / 0.2);
+  }
+  50% { 
+    box-shadow: 0 0 40px hsl(190 100% 50% / 0.4);
+  }
+}

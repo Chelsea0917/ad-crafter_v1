@@ -1,0 +1,10 @@
+Sora constraints:
+- One continuous scene
+- One main subject
+- One product instance
+- No morphing, no distortion
+- No unreadable or hallucinated text
+- Realistic lighting and motion
+
+End with:
+"High realism, cinematic lighting, stable motion, no deformation."

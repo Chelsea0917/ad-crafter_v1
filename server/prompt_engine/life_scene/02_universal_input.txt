@@ -1,0 +1,16 @@
+Input:
+
+Product Name:
+{{product_name}}
+
+Product Selling Points:
+{{selling_points}}
+(List of benefits, functional or emotional)
+
+Optional Brand Tone:
+{{brand_tone}}
+(e.g. energetic, calm, premium, friendly)
+
+Optional Environment Preference:
+{{environment}}
+(e.g. outdoor, home, urban, travel)
